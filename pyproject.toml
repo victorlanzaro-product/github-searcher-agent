@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-searcher"
+version = "0.1.0"
+description = "Busca, filtra, ranqueia e resume repositorios GitHub para AI Ops."
+requires-python = ">=3.11"
+
+[project.scripts]
+github-searcher = "github_searcher.cli:main"
+github-searcher-web = "github_searcher.web:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+github_searcher = ["static/*.html", "static/*.css", "static/*.js"]

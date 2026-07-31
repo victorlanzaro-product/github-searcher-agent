@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Searcher</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">GS</div>
+    <div>
+      <strong>GitHub Searcher</strong>
+      <span>AI Ops repository intelligence</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-band">
+      <div class="search-heading">
+        <p>REPOSITORY DISCOVERY</p>
+        <h1>Encontre projetos que valem uma análise técnica.</h1>
+      </div>
+      <form id="search-form">
+        <label for="topic">Tema</label>
+        <div class="search-row">
+          <input id="topic" name="topic" value="AI agent observability" required autocomplete="off">
+          <label class="limit-label" for="limit">Resultados</label>
+          <select id="limit" name="limit">
+            <option>5</option><option>10</option><option>15</option><option>20</option>
+          </select>
+          <button type="submit">Buscar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="workspace" aria-live="polite">
+      <div class="result-header">
+        <div>
+          <p class="eyebrow">SHORTLIST</p>
+          <h2 id="result-title">Pronto para pesquisar</h2>
+        </div>
+        <span id="result-count"></span>
+      </div>
+      <div id="status" class="status">Digite um tema e inicie a busca.</div>
+      <div id="results" class="results"></div>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
+

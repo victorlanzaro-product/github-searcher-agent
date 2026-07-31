@@ -1,0 +1,181 @@
+{
+  "topic": "LLM evaluation tools",
+  "generated_count": 5,
+  "results": [
+    {
+      "name": "raga-ai-hub/RagaAI-Catalyst",
+      "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+      "summary": "raga-ai-hub/RagaAI-Catalyst: Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view ",
+      "relevance_reason": "raga-ai-hub/RagaAI-Catalyst e relevante para 'LLM evaluation tools' pelo contexto tecnico [agentic-ai, agentic-ai-development, agentneo] e principalmente por: relevancia tematica (thematic_relevance), atualizacao recente (recency) (score total 95.52).",
+      "score": 95.52,
+      "breakdown": {
+        "thematic_relevance": {
+          "value": 1.0,
+          "weight": 0.45,
+          "contribution": 0.45
+        },
+        "stars": {
+          "value": 0.7013,
+          "weight": 0.15,
+          "contribution": 0.1052
+        },
+        "recency": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "description_quality": {
+          "value": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "ai_ops_adherence": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "total": 95.52
+      }
+    },
+    {
+      "name": "trpc-group/trpc-agent-go",
+      "url": "https://github.com/trpc-group/trpc-agent-go",
+      "summary": "trpc-group/trpc-agent-go: A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
+      "relevance_reason": "trpc-group/trpc-agent-go e relevante para 'LLM evaluation tools' pelo contexto tecnico [a2a, a2a-protocol, ag-ui] e principalmente por: relevancia tematica (thematic_relevance), atualizacao recente (recency) (score total 92.52).",
+      "score": 92.52,
+      "breakdown": {
+        "thematic_relevance": {
+          "value": 1.0,
+          "weight": 0.45,
+          "contribution": 0.45
+        },
+        "stars": {
+          "value": 0.5347,
+          "weight": 0.15,
+          "contribution": 0.0802
+        },
+        "recency": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "description_quality": {
+          "value": 0.95,
+          "weight": 0.1,
+          "contribution": 0.095
+        },
+        "ai_ops_adherence": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "total": 92.52
+      }
+    },
+    {
+      "name": "benchflow-ai/awesome-evals",
+      "url": "https://github.com/benchflow-ai/awesome-evals",
+      "summary": "benchflow-ai/awesome-evals: A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.",
+      "relevance_reason": "benchflow-ai/awesome-evals e relevante para 'LLM evaluation tools' pelo contexto tecnico [agent-evaluation, ai-agents, awesome] e principalmente por: relevancia tematica (thematic_relevance), atualizacao recente (recency) (score total 92.22).",
+      "score": 92.22,
+      "breakdown": {
+        "thematic_relevance": {
+          "value": 1.0,
+          "weight": 0.45,
+          "contribution": 0.45
+        },
+        "stars": {
+          "value": 0.4813,
+          "weight": 0.15,
+          "contribution": 0.0722
+        },
+        "recency": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "description_quality": {
+          "value": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "ai_ops_adherence": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "total": 92.22
+      }
+    },
+    {
+      "name": "Ayanami0730/arag",
+      "url": "https://github.com/Ayanami0730/arag",
+      "summary": "Ayanami0730/arag: A-RAG: Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces. State-of-the-art RAG framework with keyword, semantic, and chunk read tools for multi-hop QA.",
+      "relevance_reason": "Ayanami0730/arag e relevante para 'LLM evaluation tools' pelo contexto tecnico [agent, agentic-ai, agenticrag] e principalmente por: relevancia tematica (thematic_relevance), aderencia a praticas de AI Ops (ai_ops_adherence) (score total 91.19).",
+      "score": 91.19,
+      "breakdown": {
+        "thematic_relevance": {
+          "value": 1.0,
+          "weight": 0.45,
+          "contribution": 0.45
+        },
+        "stars": {
+          "value": 0.4182,
+          "weight": 0.15,
+          "contribution": 0.0627
+        },
+        "recency": {
+          "value": 0.9945,
+          "weight": 0.15,
+          "contribution": 0.1492
+        },
+        "description_quality": {
+          "value": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "ai_ops_adherence": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "total": 91.19
+      }
+    },
+    {
+      "name": "oxbshw/LLM-Agents-Ecosystem-Handbook",
+      "url": "https://github.com/oxbshw/LLM-Agents-Ecosystem-Handbook",
+      "summary": "oxbshw/LLM-Agents-Ecosystem-Handbook: One-stop handbook for building, deploying, and understanding LLM agents with 60+ skeletons, tutorials, ecosystem guides, and evaluation tools.",
+      "relevance_reason": "oxbshw/LLM-Agents-Ecosystem-Handbook e relevante para 'LLM evaluation tools' pelo contexto tecnico [ai, ai-agent, ai-agents] e principalmente por: relevancia tematica (thematic_relevance), atualizacao recente (recency) (score total 90.83).",
+      "score": 90.83,
+      "breakdown": {
+        "thematic_relevance": {
+          "value": 1.0,
+          "weight": 0.45,
+          "contribution": 0.45
+        },
+        "stars": {
+          "value": 0.4555,
+          "weight": 0.15,
+          "contribution": 0.0683
+        },
+        "recency": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "description_quality": {
+          "value": 0.9,
+          "weight": 0.1,
+          "contribution": 0.09
+        },
+        "ai_ops_adherence": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "total": 90.83
+      }
+    }
+  ]
+}

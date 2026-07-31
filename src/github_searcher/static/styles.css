@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+  --ink: #17211b;
+  --muted: #667069;
+  --line: #d8ded9;
+  --paper: #f5f7f4;
+  --white: #ffffff;
+  --green: #176b45;
+  --green-soft: #e2f1e8;
+  --amber: #b46619;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+.topbar { height: 68px; padding: 0 5vw; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--line); background: var(--white); }
+.brand-mark { width: 36px; height: 36px; display: grid; place-items: center; background: var(--ink); color: white; border-radius: 6px; font-size: 12px; font-weight: 800; }
+.topbar strong, .topbar span { display: block; }
+.topbar strong { font-size: 14px; }
+.topbar span { margin-top: 2px; color: var(--muted); font-size: 11px; }
+.search-band { padding: 54px 5vw 42px; background: #e9eee9; border-bottom: 1px solid var(--line); }
+.search-heading, form, .workspace { max-width: 1120px; margin-inline: auto; }
+.search-heading p, .eyebrow { margin: 0 0 8px; color: var(--green); font-size: 11px; font-weight: 800; }
+h1 { max-width: 700px; margin: 0 0 34px; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: 0; }
+form > label, .limit-label { display: block; margin-bottom: 8px; font-size: 12px; font-weight: 700; }
+.search-row { display: grid; grid-template-columns: minmax(220px, 1fr) auto 84px 112px; gap: 10px; align-items: center; }
+.limit-label { margin: 0 0 0 12px; }
+input, select, button { height: 46px; border-radius: 6px; font: inherit; }
+input, select { border: 1px solid #bfc8c1; background: white; padding: 0 13px; }
+input:focus, select:focus { outline: 2px solid #6aaa8a; outline-offset: 1px; }
+button { border: 0; background: var(--green); color: white; font-weight: 750; cursor: pointer; }
+button:disabled { cursor: wait; opacity: .65; }
+.workspace { padding: 38px 0 80px; width: min(90%, 1120px); }
+.result-header { display: flex; justify-content: space-between; align-items: end; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+h2 { margin: 0; font-size: 22px; letter-spacing: 0; }
+#result-count { color: var(--muted); font-size: 12px; }
+.status { margin-top: 22px; padding: 18px; border: 1px dashed #aeb8b0; color: var(--muted); }
+.status.loading { border-style: solid; background: var(--green-soft); color: var(--green); }
+.status.error { border-style: solid; border-color: #d8a46f; background: #fff3e7; color: #803f0b; }
+.status.hidden { display: none; }
+.results { display: grid; gap: 12px; margin-top: 18px; }
+.repo { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 16px; padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+.avatar { width: 52px; height: 52px; object-fit: cover; border-radius: 7px; background: #e5e9e5; }
+.repo-top, .identity { display: flex; align-items: center; }
+.repo-top { justify-content: space-between; gap: 16px; }
+.identity { min-width: 0; gap: 10px; }
+.position { color: var(--muted); font: 700 10px ui-monospace, monospace; }
+.repo-name { overflow-wrap: anywhere; color: var(--ink); font-size: 17px; font-weight: 760; text-decoration: none; }
+.repo-name:hover { color: var(--green); text-decoration: underline; }
+.score { min-width: 54px; padding: 7px 9px; border-radius: 5px; background: var(--ink); color: white; text-align: center; font: 750 13px ui-monospace, monospace; }
+.summary { margin: 10px 0 16px; color: #414a44; line-height: 1.55; }
+.reason { padding-left: 12px; border-left: 3px solid var(--amber); }
+.reason strong { font-size: 11px; text-transform: uppercase; }
+.reason p { margin: 4px 0 0; color: #4d5650; font-size: 13px; line-height: 1.45; }
+.factors { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 18px; }
+.factor { padding-top: 8px; border-top: 2px solid #dfe5e0; }
+.factor span, .factor b { display: block; font-size: 10px; }
+.factor span { color: var(--muted); }
+.factor b { margin-top: 3px; font-size: 12px; }
+@media (max-width: 700px) {
+  .search-band { padding-top: 34px; }
+  .search-row { grid-template-columns: 1fr 82px; }
+  .limit-label { display: none; }
+  button { grid-column: 1 / -1; }
+  .repo { grid-template-columns: 40px minmax(0, 1fr); padding: 15px; }
+  .avatar { width: 40px; height: 40px; }
+  .factors { grid-template-columns: repeat(2, 1fr); }
+}
+
